@@ -118,6 +118,10 @@ TV ARG
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://telefe.argtelemax.workers.dev/playlist.m3u8
 
+
+#EXTINF:-1 tvg-id="TN HD.uy" tvg-logo="https://i.postimg.cc/0y1xnVgp/TN.png" group-title="TV ARG", TN (Todo Noticias)
+http://dai.google.com/linear/hls/event/5OEEtA9FR-yrvhNE5K8PQQ/master.m3u8
+
 #EXTINF:-1 tvg-id="Telefe Internacional.cl" tvg-logo="https://i.postimg.cc/bJ8J2tc6/Telefe-Internacional.png" group-title="TV ARG", Telefe Internacional
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36"
 http://190.108.83.69:8000/play/a08l/index.m3u8
