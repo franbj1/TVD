@@ -107,14 +107,12 @@ TV ARG
 #EXTINF:-1 group-logo="https://i.postimg.cc/wMm57Cdc/TV-ARG.png"
 
 #EXTINF:-1 tvg-id="TV Pública.ar" tvg-logo="https://i.postimg.cc/bvtq94rG/Canal-7-Siete.png" group-title="TV ARG", Canal 7 Siete
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 http://181.209.91.106:2222/Live/120e4c580311c6685df90ec4dca2c0b1/tvpublica.playlist.m3u8
 
 #EXTINF:-1 tvg-id="America.uy" tvg-logo="https://i.postimg.cc/XYWKW0SG/America.png" group-title="TV ARG", América
-http://nexusconnects.org/play/live.php?mac=00:1A:79:A2:B8:2E&stream=1090609&extension=m3u8
-
-#EXTINF:-1 tvg-id="America.uy" tvg-logo="https://i.postimg.cc/XYWKW0SG/America.png" group-title="TV ARG", América Opc.2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://dai.google.com/linear/hls/event/OY2i_lL4SMyXE5Zaj4ULEg/master.m3u8
+https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="0909" tvg-name="Telefe • Buenos Aires, Argentina" tvg-logo="https://i.postimg.cc/BZ8FG1Dw/Telefe.png" group-title="TV ARG", Telefe
 #EXTVLCOPT:http-referrer=https://mitelefe.com/
@@ -123,6 +121,7 @@ https://telefe.argtelemax.workers.dev/playlist.m3u8
 
 
 #EXTINF:-1 tvg-id="TN HD.uy" tvg-logo="https://i.postimg.cc/0y1xnVgp/TN.png" group-title="TV ARG", TN (Todo Noticias)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 http://dai.google.com/linear/hls/event/5OEEtA9FR-yrvhNE5K8PQQ/master.m3u8
 
 #EXTINF:-1 tvg-id="Telefe Internacional.cl" tvg-logo="https://i.postimg.cc/bJ8J2tc6/Telefe-Internacional.png" group-title="TV ARG", Telefe Internacional
