@@ -115,9 +115,10 @@ http://181.209.91.106:2222/Live/120e4c580311c6685df90ec4dca2c0b1/tvpublica.playl
 https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 
 #EXTINF:-1 tvg-id="0909" tvg-name="Telefe • Buenos Aires, Argentina" tvg-logo="https://i.postimg.cc/BZ8FG1Dw/Telefe.png" group-title="TV ARG", Telefe
-#EXTVLCOPT:http-referrer=https://mitelefe.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://telefe.argtelemax.workers.dev/playlist.m3u8
+http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/TelefeHD.stream/playlist.m3u8
+#EXTVLCOPT:http-referrer=https://mitelefe.com/
+https://telefe.argtelemax.workers.dev/playlist.m3
 
 #EXTINF:-1 tvg-id="El Trece.uy" tvg-logo="https://i.postimg.cc/TYwQMjQq/El-Trece.png" group-title="TV ARG", El Trece
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
@@ -145,9 +146,6 @@ https://joy.nx-pc.edge-apps.net/hls/367dd-bmd9o-85ha8-f468n.m3u8
 #KODIPROP:inputstream.adaptive.license_key=https://delgadolife.net/mundo/api/results.php?key=e693edee3bb6b3eab4e24a9293d1204d&keyid=6ad6f6cfee9c415dff0674701bf71683
 #EXTINF:-1 tvg-id="2909" tvg-name="Telefe • Rosario, Argentina" tvg-logo="https://i.postimg.cc/8c539PMD/Telefe-Rosario.png" group-title="TV ARG", Telefe Rosario
 http://cdn-zapster-ros.trapemn.tv:1935/zapster-transco/Canal5Rosario.stream/playlist.m3u8
-#EXTVLCOPT:http-referrer=https://webclient.ctcplus.com.ar/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36
-https://cdn.sensa.com.ar/live/sta01/TlfRos/live_dash_cld/TlfRos.mpd
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://delgadolife.net/mundo/api/results.php?keyid=40eb9a4d4c2d374123cdaa14325f9589&key=432059bce61664caffc06223a1c081e2
