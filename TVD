@@ -112,7 +112,7 @@ http://181.209.91.106:2222/Live/120e4c580311c6685df90ec4dca2c0b1/tvpublica.playl
 
 #EXTINF:-1 tvg-id="America.uy" tvg-logo="https://i.postimg.cc/XYWKW0SG/America.png" group-title="TV ARG", América
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
+http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/AmericaHD.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0909" tvg-name="Telefe • Buenos Aires, Argentina" tvg-logo="https://i.postimg.cc/BZ8FG1Dw/Telefe.png" group-title="TV ARG", Telefe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
