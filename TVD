@@ -18,8 +18,8 @@ https://prepublish.f.qaotic.net/a07/americahls-100056/playlist_720p.m3u8
 https://joy.nx-pc.edge-apps.net/hls/nlpbp-d0k2m-gn1k-35cj1.m3u8
 
 #EXTINF:-1 tvg-id="ar0002" tvg-name="Telefe • Buenos Aires, Argentina" tvg-logo="https://i.postimg.cc/GtWSv8n7/Picsart-26-07-21-12-00-57-661.png" group-title="Nacional", Telefe
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 8.0.0; Pixel 2 XL Build/OPD1.170816.004) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/93.0.4577.82 Mobile Safari/537.36
-http://181.209.91.106:2222/Live/120e4c580311c6685df90ec4dca2c0b1/telefe.playlist.m3u8
+#EXTVLCOPT:http-referrer=https://mitelefe.com/
+https://telefe.argtelemax.workers.dev/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ar0003" tvg-name="El Trece • Argentina" tvg-logo="https://i.postimg.cc/6qXcd85Y/Picsart-26-09-06-03-49-54-326.png" group-title="Nacional", El Trece
 #EXTVLCOPT:http-user-agent=Android
@@ -114,11 +114,13 @@ https://cdn-zapster-ros.trapemn.tv:1936/zapster-hls/tvpublica.stream/chunks.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/AmericaHD.stream/playlist.m3u8
 
+#EXTINF:-1 tvg-id="El Nueve.ar" tvg-logo="https://i.postimg.cc/hvzLhnvz/El-Nueve.png" group-title="TV ARG", El Nueve
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/Canal9.stream/playlist.m3u8
+
 #EXTINF:-1 tvg-id="0909" tvg-name="Telefe • Buenos Aires, Argentina" tvg-logo="https://i.postimg.cc/BZ8FG1Dw/Telefe.png" group-title="TV ARG", Telefe
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/TelefeHD.stream/playlist.m3u8
-#EXTVLCOPT:http-referrer=https://mitelefe.com/
-https://telefe.argtelemax.workers.dev/playlist.m3
 
 #EXTINF:-1 tvg-id="El Trece.uy" tvg-logo="https://i.postimg.cc/TYwQMjQq/El-Trece.png" group-title="TV ARG", El Trece
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
