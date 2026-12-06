@@ -3090,7 +3090,7 @@ Cine
 #EXTINF:-1 group-logo="https://i.postimg.cc/CKjxnw4c/Cine.png"
 
 #EXTINF:-1 tvg-id="2847" tvg-name="AXN • Feed 3" tvg-logo="https://i.postimg.cc/tC3NBbJN/AXN.png" group-title="Cine", AXN
-http://181.224.255.210:8001/play/a0m8/index.m3u8?hls
+https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 https://latan.stonetv.com.br/axn/tracks-v1a1/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0836" tvg-name="AMC • Feed 1" tvg-logo="https://i.postimg.cc/tChjrD1V/AMC.png" group-title="Cine", AMC
@@ -3144,12 +3144,9 @@ http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/Universal_Channel/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36
 https://latan.stonetv.com.br/studio-universal/tracks-v1a1/playlist.m3u8
 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/owner/results.php?keyid=258b455eee76d6406f87dd02ddc735d9&key=dd8aad74c79fe839cc142d0ff6694473
 #EXTINF:-1 tvg-id="1806" tvg-name="Sony Channel • Feed 2" tvg-logo="https://i.postimg.cc/QtVb0gsQ/Sony-Channel.png" group-title="Cine", Sony Channel
-#EXTVLCOPT:http-referrer=https://webclient.axsbolivia.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36"
-https://cdn.sensa.com.ar/live/eds/Sony/live_dash_cld/Sony.mpd
+https://streaming.onnethn.com/SONY_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-id="0810" tvg-name="Sony Movies • Feed 1 Argentina" tvg-logo="https://i.postimg.cc/NjSfKBFQ/Sony-Movies.png" group-title="Cine", Sony Movies
 #EXTVLCOPT:http-user-agent=Roku/DVP-12.0 (12.0.0.4186-55)"
