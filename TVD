@@ -107,10 +107,12 @@ TV ARG
 #EXTINF:-1 group-logo="https://i.postimg.cc/wMm57Cdc/TV-ARG.png"
 
 #EXTINF:-1 tvg-id="TV Pública.ar" tvg-logo="https://i.postimg.cc/bvtq94rG/Canal-7-Siete.png" group-title="TV ARG", Canal 7 Siete
+#EXTVLCOPT:http-referrer=http://cdn-zapster-ros.trapemn.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://cdn-zapster-ros.trapemn.tv:1936/zapster-hls/tvpublica.stream/chunks.m3u8
 
 #EXTINF:-1 tvg-id="America.uy" tvg-logo="https://i.postimg.cc/XYWKW0SG/America.png" group-title="TV ARG", América
+#EXTVLCOPT:http-referrer=http://cdn-zapster-ros.trapemn.tv/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 http://cdn-zapster-ros.trapemn.tv:1935/CD-LATAM/AmericaHD.stream/playlist.m3u8
 
