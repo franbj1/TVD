@@ -317,10 +317,8 @@ TV Colombia
 #EXTINF:-1 group-logo="https://i.ibb.co/LddkRrTd/Picsart-26-01-23-17-47-31-849.webp"
 
 #EXTINF:-1 tvg-id="0943" tvg-name="Canal RCN • Colombia" tvg-logo="https://i.postimg.cc/Qx9BnKVy/Picsart-26-08-23-23-48-55-161.png" group-title="TV Colombia", RCN Televisión
-https://ds.tvabierta.net/memfs/a28c3975-eed3-47a3-8f55-f9a5bd0b0092.m3u8
-#EXTVLCOPT:http-referrer=https://tvlibre.xyz/
-#EXTVLCOPT:http-user-agent=okhttp/4.9.0
-http://libretv.ddnsfree.com/TVPLive/Play/1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+https://stream1.bitred.cl/nuestra-tele/index.m3u8
 
 #EXTINF:-1 tvg-id="RCN Novelas.co" tvg-name="RCN Novelas • Colombia" tvg-logo="https://i.postimg.cc/cCYSfW44/Picsart-26-08-23-23-37-41-273.png" group-title="TV Colombia", RCN Novelas
 https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
@@ -365,10 +363,8 @@ https://liveingesta118.cdnmedia.tv/trecetvlive/smil:rtmp01.smil/playlist.m3u8?DV
 http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8?DVR
 
 #EXTINF:-1 tvg-id="0212" tvg-name="NTN 24 • Colombia" tvg-logo="https://i.postimg.cc/J4TKYpHK/NTN24.png" group-title="TV Colombia", NTN24
-https://us.tvabierta.net/memfs/85fa8c01-bdf6-4555-9e55-f4ca55e9ed97.m3u8
-#EXTVLCOPT:http-referrer=https://tvlibre.xyz/
-#EXTVLCOPT:http-user-agent=okhttp/4.9.0
-http://libretv.ddnsfree.com/TVPLive/Play/22
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+https://stream1.bitred.cl/ntn24/index.m3u8
 
 #EXTINF:-1 tvg-id="Zoom.co" tvg-name="Zoom TV • Colombia" tvg-logo="https://i.postimg.cc/654QSmfX/Canal-Zoom2018.webp" group-title="TV Colombia", Zoom TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
