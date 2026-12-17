@@ -2225,6 +2225,9 @@ https://rds3.desdeparaguay.net:443/mitv/mitv/chunklist_w464461610.m3u8
 #EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.ibb.co/zWsqMKdt/Picsart-26-05-05-00-36-44-618.webp" group-title="TV Paraguay", N (Next)
 https://edge.enhdtv.com/nexthd/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-id="MBocaya TV.py" tvg-logo="https://i.postimg.cc/jjPnzN0B/MBocaya-TV.png" group-title="TV Paraguay", MBocaya TV
+https://video.wilohosting.com:19360/mbocayatytv/mbocayatytv.m3u8
+
 #EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/NGCkDbBL/Invasiva.png" group-title="TV Paraguay", Invasiva
 https://tv-omega-nine.vercel.app/hls/live.m3u8
 
