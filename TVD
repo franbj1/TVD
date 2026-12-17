@@ -2225,6 +2225,9 @@ https://edge.enhdtv.com/nexthd/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/NGCkDbBL/Invasiva.png" group-title="TV Paraguay", Invasiva
 https://tv-omega-nine.vercel.app/hls/live.m3u8
 
+#EXTINF:-1 tvg-id="0534" tvg-name="Alberdi TV" tvg-logo="https://i.postimg.cc/jdWBXGz2/Alberdi-Net.png" group-title="TV Paraguay", Alberdi Net
+https://tv.alberdinet.com/p-iptv-7f3c92a8/index.m3u8
+
 #EXTINF:-1 tvg-id="Canal de test.ar" tvg-logo="https://i.postimg.cc/9Q035ZYN/Del-Rey-TV.png" group-title="TV Paraguay", Del Rey TV
 https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
 
