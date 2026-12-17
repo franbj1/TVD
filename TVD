@@ -2234,6 +2234,9 @@ https://tv.alberdinet.com/p-iptv-7f3c92a8/index.m3u8
 #EXTINF:-1 tvg-id="Canal de test.ar" tvg-logo="https://i.postimg.cc/9Q035ZYN/Del-Rey-TV.png" group-title="TV Paraguay", Del Rey TV
 https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
 
+#EXTINF:-1 tvg-id="053224" tvg-name="Oasis TV" tvg-logo="https://i.postimg.cc/htVLcNyk/Oasis-TV.png" group-title="TV Paraguay", Oasis TV
+https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
+
 #EXTINF:-1 tvg-id="Radio UGA.py" tvg-logo="https://i.ibb.co/fVq7DYD5/Picsart-26-05-15-10-31-54-099.webp" group-title="TV Paraguay", RS TV
 https://copacogen.desdeparaguay.net/sagradostv/sagradostv/playlist.m3u8
 
