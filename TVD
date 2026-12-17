@@ -2084,6 +2084,9 @@ https://rds3.desdeparaguay.net/unicanal/unicanal_alta/playlist.m3u8?admin=nacion
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/1847.m3u8
 https://copacogen.desdeparaguay.net/gentv/gentv_py_alta/index.m3u8?admin=nacion
 
+#EXTINF:-1 tvg-id="021133" tvg-name=5Dias • Paraguay" tvg-logo="https://i.postimg.cc/NfdgQR0S/5-Dias.png" group-title="TV Paraguay", 5 Días
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/13.m3u8
+
 #EXTINF:-1 tvg-id="Paravisión.py" tvg-logo="https://i.ibb.co/xK5jj85F/Picsart-26-01-21-22-16-53-353.webp" group-title="TV Paraguay", Paravisión
 https://latan.stonetv.com.br/paravision/tracks-v1a1/playlist.m3u8
 
