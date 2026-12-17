@@ -2115,7 +2115,7 @@ https://copacogen.desdeparaguay.net/800tv/800tv/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://stmv6.voxtvhd.com.br/tvs/tvs/playlist.m3u8
 
-#EXTINF:-1 tvg-id="0534" tvg-name="Guapa TV" tvg-logo="https://i.postimg.cc/DykDf7BK/Guapa-TV.png" group-title="TV Paraguay", Guapa. TV
+#EXTINF:-1 tvg-id="0534" tvg-name="Guapa TV" tvg-logo="https://i.postimg.cc/DykDf7BK/Guapa-TV.png" group-title="TV Paraguay", Guapa.TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://guapa-live.argosworkspace.com/guapa/index.m3u8
 
@@ -2213,7 +2213,7 @@ https://videoserver.tmcreativos.com:19360/dcsajkpvrh/dcsajkpvrh.m3u8
 #EXTINF:-1 tvg-id="RCC.py" tvg-logo="https://i.ibb.co/RKm1gSX/Picsart-26-01-13-00-23-11-931.webp" group-title="TV Paraguay", RCC
 https://latan.stonetv.com.br/rcc/tracks-v1a1/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Nande Portete.py" tvg-logo="https://i.ibb.co/FLFrfzkB/Picsart-26-01-21-17-39-15-265.webp" group-title="TV Paraguay", Ñande Portetepe
+#EXTINF:-1 tvg-id="Nande Portete.py" tvg-logo="https://i.ibb.co/FLFrfzkB/Picsart-26-01-21-17-39-15-265.webp" group-title="TV Paraguay", Nande Portetepe
 https://video.hostingcaaguazu.com:19360/nandeportetepe/nandeportetepe.m3u8
 
 #EXTINF:-1 tvg-id="Almaya TV.py" tvg-logo="https://i.ibb.co/MxX22y4d/Picsart-26-01-14-00-13-01-297.webp" group-title="TV Paraguay", Almaya TV
@@ -2237,19 +2237,19 @@ https://tv.alberdinet.com/p-iptv-7f3c92a8/index.m3u8
 #EXTINF:-1 tvg-id="Canal de test.ar" tvg-logo="https://i.postimg.cc/9Q035ZYN/Del-Rey-TV.png" group-title="TV Paraguay", Del Rey TV
 https://video.hostingcaaguazu.com:19360/delreytv/delreytv.m3u8
 
-#EXTINF:-1 tvg-id="053224" tvg-name="Oasis TV" tvg-logo="https://i.postimg.cc/htVLcNyk/Oasis-TV.png" group-title="TV Paraguay", Oasis TV
+#EXTINF:-1 tvg-id="053224" tvg-name="Oasis TV" tvg-logo="https://i.postimg.cc/htVLcNyk/Oasis-TV.png" group-title="TV Paraguay", Oasis
 https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
 
-#EXTINF:-1 tvg-id="Radio UGA.py" tvg-logo="https://i.ibb.co/fVq7DYD5/Picsart-26-05-15-10-31-54-099.webp" group-title="TV Paraguay", RS TV
+#EXTINF:-1 tvg-id="Radio UGA.py" tvg-logo="https://i.ibb.co/fVq7DYD5/Picsart-26-05-15-10-31-54-099.webp" group-title="TV Paraguay", Sagrados TV
 https://copacogen.desdeparaguay.net/sagradostv/sagradostv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Motor Sur.py" tvg-logo="https://i.ibb.co/xKFcqfg9/Picsart-26-05-06-12-36-16-356.webp" group-title="TV Paraguay", Motor Sur
 https://live.enhdtv.com:8081/8116/index.m3u8
 
-#EXTINF:-1 tvg-id="Cosmos.py" tvg-logo="https://i.postimg.cc/L4znchtM/Cosmos.png" group-title="TV Paraguay", Cosmos
+#EXTINF:-1 tvg-id="Cosmos.py" tvg-logo="https://i.postimg.cc/L4znchtM/Cosmos.png" group-title="TV Paraguay", Cosmos TV
 https://video.hostingcaaguazu.com:19360/cosmostv/cosmostv.m3u8
 
-#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/G3yC7FhV/Canal-8-CVS.png" group-title="TV Paraguay", Canal 8 CVS
+#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/G3yC7FhV/Canal-8-CVS.png" group-title="TV Paraguay", Canal 8
 https://video.hostingcaaguazu.com:19360/canal8cvs/canal8cvs.m3u8
 
 #EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/VsWWqTPk/Canal-5-TV-MAX.png" group-title="TV Paraguay", TV MAX
@@ -2258,19 +2258,19 @@ https://tvmaxsa.com.py/hls/FB-430927919930380-0-AbzjnbAzAIR0NaFg.m3u8
 #EXTINF:-1 tvg-id="TV Chaqueña.py" tvg-logo="https://i.ibb.co/0pw6S8HB/Picsart-26-05-06-13-36-32-153.webp" group-title="TV Paraguay", TV Chaqueña
 https://copacogen.desdeparaguay.net/tvchaquena/tvchaquena/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TV Chaqueña" tvg-logo="https://i.ibb.co/fdTRFJrF/Picsart-26-02-07-15-12-16-328.webp" group-title="TV Paraguay", Ñandejara TV
+#EXTINF:-1 tvg-id="TV Chaqueña" tvg-logo="https://i.ibb.co/fdTRFJrF/Picsart-26-02-07-15-12-16-328.webp" group-title="TV Paraguay", Nandejara TV
 https://copacogen.desdeparaguay.net/nandejaraneetv/nandejaraneetv/playlist.m3u8
 
 #EXTINF:-1 tvg-id="TV8 Visión.py" tvg-logo="https://i.postimg.cc/XYKpYPYH/Picsart-26-06-15-03-39-53-986.png" group-title="TV Paraguay", Visión TV
 https://copacogen.desdeparaguay.net/satelitaltv/satelitaltv/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/0jxcWpZT/Colmenar-TV.png" group-title="TV Paraguay", Colmenar TV
+#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/0jxcWpZT/Colmenar-TV.png" group-title="TV Paraguay", Radio Colmenar
 https://tvdatta.com:3041/live/colmenarlive.m3u8
 
-#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/pLS1B5j8/Guaira-TV.png" group-title="TV Paraguay", Guaira TV
+#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/pLS1B5j8/Guaira-TV.png" group-title="TV Paraguay", Radio Guaira
 https://tvdatta.com:3991/live/guairatvlive.m3u8
 
-#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/FzYvWtKV/Local-Net-TV.png" group-title="TV Paraguay", Local Net TV
+#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/c1rTVxYN/Local-Net.png" group-title="TV Paraguay", Local Net TV
 https://video.hostingcaaguazu.com:19360/localtv/localtv.m3u8
 
 TV España
