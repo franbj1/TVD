@@ -1115,8 +1115,8 @@ https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea
 #EXTVLCOPT:http-user-agent=APPMOVIL-e4ff1c8cc00f29e8
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/america.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="0955" tvg-name="América TV • Perú" tvg-logo="https://i.postimg.cc/3W5J12g8/America-TV.png" group-title="TV Peru", América TV Bitel 360
-https://live-bd2.tv360.bitel.com.pe/manifest/america/master_clean_source.m3u8?manifestfilter=video_bitrate:1-3000000&uid=12536436
+#EXTINF:-1 tvg-id="0955" tvg-name="América TV • Perú" tvg-logo="https://i.postimg.cc/3W5J12g8/America-TV.png" group-title="TV Peru", América TV Opc.2
+https://live-bd5.tv360.bitel.com.pe/a_eedgJejYboTqeQbQyo2w/1797601521/manifest/america/master_clean_source.m3u8?manifestfilter=video_bitrate:1-4000000&uid=9302244
 
 #EXTINF:-1 tvg-id="0955" tvg-name="América TV • Perú" tvg-logo="https://i.postimg.cc/3W5J12g8/America-TV.png" group-title="TV Peru", América TV Opc.3
 https://stream.ecoperu.tv/AMERICA/tracks-v1a1/mono.m3u8
@@ -1143,7 +1143,7 @@ https://ddycmnicl95kp.cloudfront.net/live/1wk5g7itgjof/master.m3u8
 #EXTVLCOPT:http-user-agent=APPMOVIL-e4ff1c8cc00f29e8
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/atvsur.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ATV Sur.pe" tvg-logo="https://i.postimg.cc/wvmWW8zn/Picsart-26-08-06-22-59-24-225.png" group-title="TV Peru", ATV Sur Bitel 360
+#EXTINF:-1 tvg-id="ATV Sur.pe" tvg-logo="https://i.postimg.cc/wvmWW8zn/Picsart-26-08-06-22-59-24-225.png" group-title="TV Peru", ATV Sur Opc.2
 #EXTVLCOPT:http-user-agent=App/1.6 (Linux;Android 15) ExoPlayerLib/2.16.1"
 https://live-evg16.tv360.bitel.com.pe/bitel/atvsur_abr/playlist.m3u8
 
@@ -1155,7 +1155,7 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/atvplus.stream/playlist.m3u8
 #EXTVLCOPT:http-user-agent=APPMOVIL-e4ff1c8cc00f29e8
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/global.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="GLOBAL TV.pe" tvg-logo="https://i.postimg.cc/6TxJhSz1/Picsart-26-07-06-15-21-37-776.png" group-title="TV Peru", Global TV Bitel 360
+#EXTINF:-1 tvg-id="GLOBAL TV.pe" tvg-logo="https://i.postimg.cc/6TxJhSz1/Picsart-26-07-06-15-21-37-776.png" group-title="TV Peru", Global TV Opc.2
 #EXTVLCOPT:http-user-agent=App/1.6 (Linux;Android 15) ExoPlayerLib/2.16.1"
 https://live-evg7.tv360.bitel.com.pe/bitel/global_abr/playlist.m3u8
 
@@ -1163,7 +1163,7 @@ https://live-evg7.tv360.bitel.com.pe/bitel/global_abr/playlist.m3u8
 #EXTVLCOPT:http-user-agent=APPMOVIL-e4ff1c8cc00f29e8
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/panamericana.stream/playlist.m3u8
 
-#EXTINF:-1 tvg-id="PANAMERICANA TELEVISION.pe" tvg-logo="https://i.postimg.cc/c1jGY49r/Picsart-26-07-05-23-30-56-246.png" group-title="TV Peru", Panamericana TV Alterno
+#EXTINF:-1 tvg-id="PANAMERICANA TELEVISION.pe" tvg-logo="https://i.postimg.cc/c1jGY49r/Picsart-26-07-05-23-30-56-246.png" group-title="TV Peru", Panamericana TV Opc.2
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0.6723.73 Mobile Safari/537.36
 https://stream.ecoperu.tv/PANAMERICANA/tracks-v1a1/mono.m3u8
 
