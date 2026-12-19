@@ -2986,7 +2986,7 @@ https://dish-arg.akamaized.net/Content/DASH/Live/channel(cartoonitohd)/manifest.
 #KODIPROP:inputstream.adaptive.license_key=a57ec54090c0b450f2e2ef90de4013f9:a49da89c878182c99b9d2e9282d5aa3a
 #EXTINF:-1 tvg-id="Discovery Kids.ar" tvg-logo="https://i.ibb.co/wHtbFpy/1176px-Discovery-Kids-2021-2-D-Gradient-svg.png" group-title="Infantil", Discovery Kids
 #EXTVLCOPT:http-user-agent=Android
-https://dish-arg.akamaized.net/Content/DASH/Live/channel(discoverykids)/manifest.mpd
+https://cdn1.intercom.cdn.moderntv.eu/intercom/stream/DISCOVERYKIDS/20-hls/live-media.m3u8?_cdn_attrs=account%3Dintercom%2Cresource%3DDISCOVERYKIDS_stream_vl&_cdn_session=675345917&_cdn_token=8bcb028713b0697e1b173eda880a58ff57926600
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://m3ukodi.com/php/clearkey_hextobase64/results.php?keyid%5B%5D=70d91b14935a3599f02e5dab71ef21dc&key%5B%5D=803e9152e9daf717b772399a97802076
@@ -3062,11 +3062,8 @@ https://joy.nx-pc.edge-apps.net/hls/9649e-56dn4-4b1g5-dilf.m3u8
 #EXTINF:-1 tvg-id="Clan TVE.ar" tvg-logo="https://i.ibb.co/TxhQ2Pgd/Picsart-26-04-16-13-11-27-111.webp" group-title="Infantil", Clan
 https://nog-live1-ott.izzigo.tv/12/out/u/dash/CLAN-HD/default.mpd
 
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6957d1b268de52d70a69ad287960839e:00aeb583afc321e7c75a95b080c70441
 #EXTINF:-1 tvg-id="0330" tvg-name="Edye TV" tvg-logo="https://i.ibb.co/G47Yvybw/Picsart-25-11-21-19-37-37-040.webp" group-title="Infantil", Edye TV
 https://d19lqzmtwt5yjz.cloudfront.net/edye-tv/edye-tv.m3u8
-https://nog-live1-ott.izzigo.tv/12/out/u/dash/EDYE-HD/default.mpd
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://m3ukodi.com/php/clearkey_hextobase64/results.php?key%5B%5D=6c9b3103cd519fcad556e84f918998cd&keyid%5B%5D=391ad12844fdb7c127e2c7ba23582b3b
@@ -3084,15 +3081,6 @@ https://cdn.energeek.cl/hls/energeekfan.m3u8
 #EXTINF:-1 tvg-id="0315" tvg-name="EnerGeek Radio" tvg-logo="https://i.postimg.cc/sxLQttLq/Picsart-26-07-11-15-17-41-443.png" group-title="Infantil", ☆⋆EneerGeek Radio⋆☆
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://cdn.energeek.cl/hls/energeekradio.m3u8
-
-#EXTINF:-1 tvg-id="Magic Kids" tvg-logo="https://i.postimg.cc/85RJ5gvS/Picsart-26-06-21-00-39-31-291.png" group-title="Infantil", Magïc Kids
-https://kali.vdopanel.com:3140/stream/play.m3u8
-
-#EXTINF:-1 tvg-id="Magictv" tvg-logo="https://i.postimg.cc/52MDNcLb/Picsart-26-06-16-03-24-49-915.png" group-title="Infantil", Magïc TV
-https://183.bozztv.com/giatv/giatv-magicplus/magicplus/chunks.m3u8
-
-#EXTINF:-1 tvg-id="0309" tvg-name="Laika Magica" tvg-logo="https://i.postimg.cc/fyyDKG5q/Picsart-26-06-16-03-31-10-925.png" group-title="Infantil", Retro Magïco
-https://lbgo.bozztv.com/ssh101/ssh101/retromagicocnl/playlist.m3u8
 
 #EXTINF:-1 tvg-id="DuckTV.es" tvg-logo="https://i.supaimg.com/86e68a8c-75f9-4189-87d3-e1423aaed192/f41cc2c1-0409-4b71-b91b-171ec269422c.png" group-title="Infantil", Duck TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
