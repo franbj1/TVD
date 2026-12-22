@@ -431,14 +431,16 @@ TV Ecuador
 #EXTINF:-1 group-logo="https://i.ibb.co/mC4cPTs4/Picsart-26-01-26-16-07-10-512.webp"
 
 #EXTINF:-1 tvg-id="Canal Ecuavisa (Ecuador).ec" tvg-logo="https://i.postimg.cc/fyDrfgs7/Picsart-26-08-19-18-30-32-277.png" group-title="TV Ecuador", Ecuavisa
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/338.m3u8
-https://redirector.rudo.video/hls-video/c54ac2799874375c81c1672abb700870537c5223/ecuavisa/ecuavisa.smil/playlist_dvr.m3u8?did=r1us24762927144f01e1165d59c2c6e21b3091b609f4&ndvc=1
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+https://labs.n4ri.xyz/testing/live/cyx-EcuavisaHD.m3u8
 
 #EXTINF:-1 tvg-id="Teleamazonas.ec" tvg-logo="https://i.postimg.cc/rwKYjrBH/Picsart-26-08-19-18-27-27-312.png" group-title="TV Ecuador", Teleamazonas
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
 http://45.224.97.181:9999/Teleamazonas/index.m3u8
 
 #EXTINF:-1 tvg-id="Canal TC Televisión" tvg-logo="https://i.postimg.cc/rsRKgg9m/Picsart-26-08-19-18-35-06-245.png" group-title="TV Ecuador", TC Televisión
-http://45.224.97.181:9999/TC/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+https://labs.n4ri.xyz/testing/live/cyx-TCTelevisionHD.m3u8
 
 #EXTINF:-1 tvg-id="oromar" tvg-logo="https://i.ibb.co/9F8HS9g/1769727410877.webp" group-title="TV Ecuador", Oromar TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
@@ -456,13 +458,16 @@ https://play.once.net.ec/telerama/live.tv/538.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://cloudpro.servidoresdestream.com:8081/8020/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal RTS" tvg-logo="https://i.ibb.co/33wjr9r/Picsart-26-01-26-16-42-22-067.webp" group-title="TV Ecuador", RTS (Geo Bloqueo VPN)
-https://d2w3o8zn50cs1k.cloudfront.net/ts:abr.m3u8
+#EXTINF:-1 tvg-id="Canal RTS" tvg-logo="https://i.ibb.co/33wjr9r/Picsart-26-01-26-16-42-22-067.webp" group-title="TV Ecuador", RTS
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+https://labs.n4ri.xyz/testing/live/cyx-RTS.m3u8
 
 #EXTINF:-1 tvg-id="TVC.ec" tvg-logo="https://i.ibb.co/JFjWx3Bd/TVCEcuador2023.webp" group-title="TV Ecuador", TVC
-https://live.getcirca.run/3757947336/ts:abr.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+https://labs.n4ri.xyz/testing/live/cyx-TVC.m3u8
 
 #EXTINF:-1 tvg-id="Canal Ecuador TV.ec" tvg-logo="https://i.ibb.co/d4Qp9PbB/Picsart-26-03-25-02-37-33-524.webp" group-title="TV Ecuador", Ecuador TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 
 #EXTINF:-1 tvg-id="Educa TV.ec" tvg-logo="https://i.ibb.co/v48dP4DR/1774535800608.webp" group-title="TV Ecuador", Educa TV
