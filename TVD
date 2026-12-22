@@ -1009,31 +1009,29 @@ http://ats-edge-iqui-1.live.clarovtrcdn.vtrplay.com/megahdchi/vxfmt=dp/playlist.
 https://cdn-live.mundogo.cl/mega2/mega2.mpd
 
 #EXTINF:-1 tvg-id="Canal 13.cl" tvg-logo="https://i.postimg.cc/TYxVMj1G/Canal-13.png" group-title="TV Chile", Canal 13
-http://ats-edge-iqui-1.live.clarovtrcdn.vtrplay.com/13chdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+https://labs.n4ri.xyz/testing/live/cyx-Canal13ChileHD.m3u8
 
 #EXTINF:-1 tvg-id="T13 En Vivo.cl" tvg-logo="https://i.postimg.cc/ZqHgpYgk/T13.png" group-title="TV Chile", T13
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8?did='+_dpssid
 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://dl.dropbox.com/scl/fi/j75bl6lor5byhevz0js1n/ntv-mundogo.json?rlkey=8hsh9gqibxoczabae752tv6ia&st=vbk9zo9v&dl=0
 #EXTINF:-1 tvg-id="NTV.cl" tvg-logo="https://i.postimg.cc/Bvby5fG4/NTV.png" group-title="TV Chile", NTV
 http://ats-edge-iqui-1.live.clarovtrcdn.vtrplay.com/ntvhdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://vercel-php-clearkey-hex-base64-json.vercel.app/api/results.php?keyid=b108e54efb596e5d6403a1759deea810&key=781e087cf7f814fd187f74daa62d112a
 #EXTINF:-1 tvg-id="TV Chile.ar" tvg-logo="https://i.postimg.cc/tR82wVQS/TV-Chile.png" group-title="TV Chile", TV Chile
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://streaming.onnethn.com/TV_CHILE/index.m3u8
 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://dl.dropbox.com/scl/fi/gibxl5arn8vgka14wl4a8/24-horas-mundogo.json?rlkey=ysl6jm96y77hcf5wrbn7x2ctd&st=rsnu13m4&dl=0
 #EXTINF:-1 tvg-id="24 Horas HD.cl" tvg-logo="https://i.postimg.cc/V6DWKdBy/24-Horas.png" group-title="TV Chile", 24 Horas
-https://cdn-live.mundogo.cl/24horas/24horas.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+https://labs.n4ri.xyz/testing/live/cyx-Canal24horasHD.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://dl.dropbox.com/scl/fi/vd3h9nxklgi8ag99kb1gq/tvn-mundogo.json?rlkey=e3t3lr4hpcd9mgwdqsfk6u4ff&st=iionogap&dl=0
 #EXTINF:-1 tvg-id="TVN.cl" tvg-logo="https://i.postimg.cc/VkpTFHsb/TVN.png" group-title="TV Chile", TVN
-https://cdn-live.mundogo.cl/tvn/tvn.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+https://labs.n4ri.xyz/testing/live/cyx-TVNHD.m3u8
 
 #EXTINF:-1 tvg-id="0117" tvg-name="TVN 3" tvg-logo="https://i.postimg.cc/jS2G59Kc/TVN-3.png" group-title="TV Chile", TVN 3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
