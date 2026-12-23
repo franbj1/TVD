@@ -2025,9 +2025,9 @@ https://mcgo3.boldmss.com/CANAL_5/CANAL_5_MC.isml/manifest.mpd
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_5959905171034333.m3u8
 
-#EXTINF:-1 tvg-id="UCL.pe" tvg-logo="https://i.postimg.cc/85ZSnBV0/Picsart-26-09-01-14-54-58-933.png" group-title="TV Uruguay", UCL Televisión
+#EXTINF:-1 tvg-id="UCL.uy" tvg-logo="https://i.postimg.cc/85ZSnBV0/Picsart-26-09-01-14-54-58-933.png" group-title="TV Uruguay", UCL Televisión
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
-https://livedelta.cdn.antel.net.uy/out/u/url_canalu.m3u8
+https://streamingmcbo.ddns.net:8081/ucltelevision/playlist.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=c926dba1fe354d529601ee6e38fe0a4b:41c5da6d1608e6377ff86c0ded7d042a
