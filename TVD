@@ -2008,9 +2008,6 @@ https://labs.n4ri.xyz/testing/live/cyx_56129004533156624803.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_41537558028489207349406.m3u8
 
-#EXTINF:-1 tvg-id="uy0002" tvg-name="Canal 10 (Saeta) • Uruguay" tvg-logo="https://i.postimg.cc/tgqRWPk8/GH-Gran-Hermano-Uruguay.png" group-title="TV Uruguay", GH Uruguay
-https://7513b438a7344ce091a2b9cf6e46dc27.mediatailor.us-east-1.amazonaws.com/v1/dash/dffceb859a31f14d0ed059ef6b4e2e4d850e60b1/live_1285/1285_GRAN_HERMANO_CAMARA_3_DASH/manifest.mpd
-
 #EXTINF:-1 tvg-id="uy0003" tvg-name="Teledoce • Uruguay" tvg-logo="https://i.postimg.cc/fb92j5wt/Picsart-26-09-16-18-33-46-393.png" group-title="TV Uruguay", Teledoce
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_3CF30365E76B2ACE41F2457.m3u8
@@ -2037,7 +2034,7 @@ https://5e50264bd6766.streamlock.net:443/canal11ury/videocanal11ury/playlist.m3u
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://hostingservicios.info/hls/tv-florida.m3u8
 
-#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/8czFM3Bx/Picsart-26-08-17-17-41-53-935.png" group-title="TV Uruguay", Del Este TV
+#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/8czFM3Bx/Picsart-26-08-17-17-41-53-935.png" group-title="TV Uruguay", Del Sur TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://183.bozztv.com/giatv/giatv-DELESTEENVIVO/DELESTEENVIVO/chunks.m3u8
 
