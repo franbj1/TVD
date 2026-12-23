@@ -315,7 +315,7 @@ TV Colombia
 #EXTINF:-1 group-logo="https://i.ibb.co/LddkRrTd/Picsart-26-01-23-17-47-31-849.webp"
 
 #EXTINF:-1 tvg-id="0943" tvg-name="Canal RCN • Colombia" tvg-logo="https://i.postimg.cc/Qx9BnKVy/Picsart-26-08-23-23-48-55-161.png" group-title="TV Colombia", RCN Televisión
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_RCNHD.m3u8
 
 #EXTINF:-1 tvg-id="RCN Novelas.co" tvg-name="RCN Novelas • Colombia" tvg-logo="https://i.postimg.cc/cCYSfW44/Picsart-26-08-23-23-37-41-273.png" group-title="TV Colombia", RCN Novelas
@@ -334,9 +334,6 @@ https://labs.n4ri.xyz/testing/live/cyx_C66BF237FA702B1575E.m3u8
 https://cdnbarinas.tvzamora.com/canalcapital/index.m3u8
 https://hls-us.tvabierta.net/secure-hls/canalcapital.m3u8
 http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
-https://hls.tvabierta.net/hls/canalcapital.m3u8
-#EXTVLCOPT:http-referrer=https://tvlibre.xyz/
-#EXTVLCOPT:http-user-agent=okhttp/4.9.0
 
 #EXTINF:-1 tvg-id="CaliTV.co" tvg-name="Cali TV • Colombia" tvg-logo="https://i.postimg.cc/3R3Zd7NJ/Picsart-26-08-18-23-40-45-478.png" group-title="TV Colombia", Cali TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
@@ -347,7 +344,8 @@ https://5ab772334c39c.streamlock.net/live-calitv/calitv1/playlist.m3u8?DVR
 http://5ea86ddd14ce7.streamlock.net:1935/live/cable09061970/.m3u8?DVR
 
 #EXTINF:-1 tvg-id="0945" tvg-name="City TV • Colombia" tvg-logo="https://i.postimg.cc/YCLS85nY/Picsart-26-08-23-23-28-11-611.png" group-title="TV Colombia", City TV
-https://cdnbarinas.tvzamora.com/citytv/index.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+https://labs.n4ri.xyz/testing/live/cyx-CityTV.m3u8
 
 #EXTINF:-1 tvg-id="0946" tvg-name="Trece • Colombia" tvg-logo="https://i.postimg.cc/02BXFg4m/Picsart-26-08-18-19-48-28-801.png" group-title="TV Colombia", Trece
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/83.0.4103.97 Safari/537.36 CrKey/1.44.191160"
@@ -367,7 +365,6 @@ https://cast-zoomtv.vdatacenter.io:19360/streaming1/streaming1.m3u8?DVR
 
 #EXTINF:-1 tvg-id="Rumba TV.co" tvg-name="Rumba TV • Colombia" tvg-logo="https://i.postimg.cc/SRqdGHWb/Picsart-26-08-20-15-25-16-873.png" group-title="TV Colombia", Rumba TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://cdnbarinas.tvzamora.com/rumbatv/index.m3u8
 http://181.78.8.199:8000/play/a0ec/index.m3u8?DVR
 
 #EXTINF:-1 tvg-id="0001" tvg-name="Programación Variada" tvg-logo="https://i.postimg.cc/NFDyGRvC/Super-Musica.png" group-title="TV Colombia", Súper Música
