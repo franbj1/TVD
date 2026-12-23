@@ -473,11 +473,11 @@ https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Gamavisión.ec" tvg-logo="https://i.ibb.co/VcZDxgxg/Picsart-26-03-27-02-45-30-602.webp" group-title="TV Ecuador", Gamavisión
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://labs.n4ri.xyz/testing/live/cyx-GAMAVISION.m3u8
+https://labs.n4ri.xyz/testing/live/cyx_B76517003EC7A85027B1D9E.m3u8
 
 #EXTINF:-1 tvg-id="ECDF.ec" tvg-name="FUTBOL" tvg-logo="https://i.postimg.cc/7Pjh2bGg/ECDF.png" group-title="TV Ecuador", ECDF
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://labs.n4ri.xyz/testing/live/cyx-ECDFHD.m3u8
+https://labs.n4ri.xyz/testing/live/cyx_8305D098072D9C0370F79944.m3u8
 
 TV Venezuela
 
