@@ -547,14 +547,10 @@ TV México
 
 #EXTINF:-1 group-logo="https://i.ibb.co/KpNwcXYD/Picsart-26-01-09-20-33-45-551.webp"
 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://oikoapp.xyz/selvanegra/results.php?key=0ab1bc308c773d627f5a511f0fffc0e4&keyid=109e7fcb4970436a9e4628090c208451
 #EXTINF:-1 tvg-id="AZTECA 7.mx" tvg-logo="https://i.ibb.co/xSCdHv2R/Picsart-25-11-07-16-08-09-052.webp" group-title="TV México", Azteca 7
 #EXTVLCOPT:http-user-agent=izzigo/11.5.1(8)_prd izzigo ahh (Linux;Android 10) ExoPlayerLib/2.14.2
-https://labs.n4ri.xyz/testing/live/cyx-Azteca7HD.m3u8
+https://labs.n4ri.xyz/testing/live/cyx_E3A28A928F231FEF7C67A.m3u8
 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://m3ukodi.com/php/clearkey_hextobase64/results.php?key%5B%5D=6e5ee266b112e58a0e27e4384b03ed76&keyid%5B%5D=578f77c2e0fb7b31b1676b75b57fe922
 #EXTINF:-1 tvg-id="CANAL 5.mx" tvg-logo="https://i.ibb.co/d4MyZMKh/df094zq-78040c6e-c793-4b3a-8625-2cbd17270409.png" group-title="TV México", Canal 5
 #EXTVLCOPT:http-user-agent=izzigo/11.5.1(8)_prd izzigo ahh (Linux;Android 10) ExoPlayerLib/2.14.2
 https://labs.n4ri.xyz/testing/live/cyx-Canal5HD.m3u8
@@ -569,11 +565,9 @@ https://aca-live1-ott.izzigo.tv/14/out/u/dash/DISTRITO-COMEDIA-HD/default.mpd
 #EXTINF:-1 tvg-id="Distrito Comedia.mx" tvg-logo="https://i.ibb.co/Xrv46wdW/Picsart-26-05-01-18-57-28-691.webp" group-title="TV México", Distrito Comedia
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jainwiiq5g/out/v1/1094f5319566443cb6a9000810384a1a/cenc.mpd
 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=f49c809a99d0454981ae6700d25ba0fb:1999b5fbfd058bc1a2acf3d3cdb7a78d
 #EXTINF:-1 tvg-id="UNICABLE.mx" tvg-logo="https://i.ibb.co/nMmTj0r2/Picsart-25-11-06-20-24-17-965.webp" group-title="TV México", Unicable
 #EXTVLCOPT:http-user-agent=izzigo/11.5.1(8)_prd izzigo ahh (Linux;Android 10) ExoPlayerLib/2.14.2
-https://aca-live4-ott.izzigo.tv/12/out/u/dash/UNICABLE-HD/default.mpd
+https://labs.n4ri.xyz/testing/live/cyx-UbicableHD.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=ddc9999541dad679f4cad78b0a7e4247:ba9514392b590d7c1f3b0c06a10e3c88
