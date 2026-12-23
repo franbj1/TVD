@@ -2029,11 +2029,6 @@ https://labs.n4ri.xyz/testing/live/cyx_5959905171034333.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://streamingmcbo.ddns.net:8081/ucltelevision/playlist.m3u8
 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=c926dba1fe354d529601ee6e38fe0a4b:41c5da6d1608e6377ff86c0ded7d042a
-#EXTINF:-1 tvg-id="Canal 21.uy" tvg-logo="https://i.postimg.cc/LXHP6B8F/Canal-21-Uruguay.png" group-title="TV Uruguay", Canal (21)
-https://mcgo3.boldmss.com/CANAL_21/CANAL_21_MC.isml/manifest.mpd
-
 #EXTINF:-1 tvg-id="CanalOncePunta.uy" tvg-logo="https://i.postimg.cc/Fs98C8dy/Picsart-26-07-03-12-51-16-348.png" group-title="TV Uruguay", Canal 11
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://5e50264bd6766.streamlock.net:443/canal11ury/videocanal11ury/playlist.m3u8
@@ -2045,10 +2040,6 @@ https://hostingservicios.info/hls/tv-florida.m3u8
 #EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/8czFM3Bx/Picsart-26-08-17-17-41-53-935.png" group-title="TV Uruguay", Del Este TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://183.bozztv.com/giatv/giatv-DELESTEENVIVO/DELESTEENVIVO/chunks.m3u8
-
-#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/05J1QdgC/Picsart-26-09-16-17-27-17-494.png" group-title="TV Uruguay", VIVO TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
-https://stream.vivotv.uy/hls/stream.m3u8
 
 #EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/KYmMK5d5/Picsart-26-07-02-16-01-34-131.png" group-title="TV Uruguay", Alma TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
