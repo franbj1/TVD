@@ -471,11 +471,9 @@ https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TV Victoria.ec" tvg-logo="https://i.ibb.co/ccxdyj7G/Picsart-26-04-26-11-18-01-029.webp" group-title="TV Ecuador", TV Victoria
-http://flowlive360net.com/luisdtvcol-2024/rTBNRDxuqESg/42.m3u8
-
 #EXTINF:-1 tvg-id="Canal.Gamavisión.ec" tvg-logo="https://i.ibb.co/VcZDxgxg/Picsart-26-03-27-02-45-30-602.webp" group-title="TV Ecuador", Gamavisión
-https://labs.n4ri.xyz/testing/live/cyx-GAMAHD.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+https://labs.n4ri.xyz/testing/live/cyx-GAMAVISION.m3u8
 
 #EXTINF:-1 tvg-id="Austral TV.ec" tvg-logo="https://i.ibb.co/b5fgRypZ/Picsart-26-03-26-03-37-03-882.webp" group-title="TV Ecuador", Austral TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
@@ -489,23 +487,9 @@ https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8?PlaylistM3
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://7.innovatestream.pe:19360/ecuadortest/ecuadortest.m3u8
 
-#EXTINF:-1 tvg-id="America Estereo.ec" tvg-logo="https://i.ibb.co/gMmCfYJx/Picsart-26-01-29-18-04-09-407.webp" group-title="TV Ecuador", América Estereo
-https://video2.makrodigital.com/americaestereoquito/americaestereoquito/playlist.m3u8?PlaylistM3UCL
-
-#EXTINF:-1 tvg-id="Red TVE Ventanas.ec" tvg-logo="https://i.ibb.co/Fb9RW6qr/1769721710145.webp" group-title="TV Ecuador", Red TVE Ventanas
-https://s2.tvdatta.com:3825/live/redtvelive.m3u8?PlaylistM3UCL
-
-#EXTINF:-1 tvg-id="RTU.ec" tvg-logo="https://i.ibb.co/dy9Dp6m/Picsart-26-01-29-18-23-38-476.webp" group-title="TV Ecuador", RTU
-https://video1.makrodigital.com/rtu/rtu/playlist.m3u8?PlaylistM3UCL
-
-#EXTINF:-1 tvg-id="Puruwa TV.ec" tvg-logo="https://i.ibb.co/FkyJWyKS/Picsart-26-01-29-18-33-38-202.webp" group-title="TV Ecuador", Puruwa TV
-https://live.tvcontrolcp.com:1936/puruwatv/puruwatv/playlist.m3u8?PlaylistM3UCL
-
-#EXTINF:-1 tvg-id="TVPJ.ec" tvg-logo="https://i.ibb.co/jv7td9ZM/Picsart-26-01-29-18-55-45-916.webp" group-title="TV Ecuador", Radio TVPJ
-https://eu1.servers10.com:8081/8020/index.m3u8
-
 #EXTINF:-1 tvg-id="ECDF.ec" tvg-name="FUTBOL" tvg-logo="https://i.postimg.cc/7Pjh2bGg/ECDF.png" group-title="TV Ecuador", ECDF
-http://m3u.tvcluboficial.com/free/ReachBot/Kip/342.m3u8
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+https://labs.n4ri.xyz/testing/live/cyx-ECDFHD.m3u8
 
 TV Venezuela
 
