@@ -389,6 +389,7 @@ TV Venezuela
 
 #EXTINF:-1 tvg-id="VENEVISION.ve" tvg-logo="https://i.postimg.cc/HWb2C3VM/Picsart-26-09-05-01-43-21-033.png" group-title="TV Venezuela", Venevisión
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+https://labs.n4ri.xyz/testing/live/cyx_64188486940047017268.m3u8
 https://dai.google.com/linear/hls/event/q2LqrJ2ZRP6UuyzA6X0VsA/master.m3u8
 
 #EXTINF:-1 tvg-id="VENEVISION PLUS.ve" tvg-logo="https://i.postimg.cc/RZ90BmZz/Picsart-26-09-04-15-03-39-764.png" group-title="TV Venezuela", Venevisión Plus
@@ -397,15 +398,15 @@ https://veplus-ioriver-cdn.encoders.immergo.tv/master.m3u8
 
 #EXTINF:-1 tvg-id="TELEVEN.ve" tvg-logo="https://i.postimg.cc/nLTjnjqP/Picsart-26-09-05-01-17-52-042.png" group-title="TV Venezuela", Televen
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://ds.tvabierta.net/memfs/1afd4436-1b0c-4c36-b003-7c6e1f2a791c.m3u8
+https://labs.n4ri.xyz/testing/live/cyx_96308588239071877024774.m3u8
 
 #EXTINF:-1 tvg-id="TLT.ve" tvg-logo="https://i.postimg.cc/05d5vntw/Picsart-26-09-03-11-41-59-237.png" group-title="TV Venezuela", TLT Teletuya
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://hls.tvabierta.net/hls/teletuya.m3u8
+https://labs.n4ri.xyz/testing/live/cyx_D13A102CCF1F4D6FA95F256.m3u8
 
 #EXTINF:-1 tvg-id="VTV.ve" tvg-logo="https://i.postimg.cc/rsg2QmmV/image-1000023779-converted-To-Png.png" group-title="TV Venezuela", Venezolana
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://hls.tvabierta.net/hls/vtv.m3u8
+https://labs.n4ri.xyz/testing/live/cyx-VTVHD.m3u8
 
 #EXTINF:-1 tvg-id="TVES.ve" tvg-logo="https://i.postimg.cc/QdqvsX9S/Picsart-26-09-05-13-00-47-538.png" group-title="TV Venezuela", TVES
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
@@ -422,10 +423,6 @@ https://streaming.canal-i.com/canal-i/live/master.m3u8
 #EXTINF:-1 tvg-id="GLOBOVISION.ve" tvg-logo="https://i.postimg.cc/yNq2k4xB/Picsart-26-09-03-11-44-12-888.png" group-title="TV Venezuela", Globovisión
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
-
-#EXTINF:-1 tvg-id="VEPACO TV.ve" tvg-logo="https://i.postimg.cc/5NFNpxSP/Picsart-26-09-05-05-41-08-953.png" group-title="TV Venezuela", Vepaco TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://cloud.fastchannel.es/manifiest/hls/prog9/vepacotv.m3u8
 
 #EXTINF:-1 tvg-id="TELESUR.ve" tvg-logo="https://i.postimg.cc/hv0Z40PX/Picsart-26-09-05-02-04-15-947.png" group-title="TV Venezuela", Telesur
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
