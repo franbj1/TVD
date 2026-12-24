@@ -231,7 +231,7 @@ TV Colombia
 
 #EXTINF:-1 tvg-id="0943" tvg-name="Canal RCN • Colombia" tvg-logo="https://i.postimg.cc/Qx9BnKVy/Picsart-26-08-23-23-48-55-161.png" group-title="TV Colombia", RCN Televisión
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://labs.n4ri.xyz/testing/live/cyx_RCNHD.m3u8
+https://labs.n4ri.xyz/testing/live/cyx-RCNHD.m3u8
 
 #EXTINF:-1 tvg-id="RCN Novelas.co" tvg-name="RCN Novelas • Colombia" tvg-logo="https://i.postimg.cc/cCYSfW44/Picsart-26-08-23-23-37-41-273.png" group-title="TV Colombia", RCN Novelas
 https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8
