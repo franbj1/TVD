@@ -342,7 +342,7 @@ TV Ecuador
 
 #EXTINF:-1 group-logo="https://i.ibb.co/mC4cPTs4/Picsart-26-01-26-16-07-10-512.webp"
 
-#EXTINF:-1 tvg-id="ec0001" tvg-name="Ecuavisa • Ecuador" tvg-logo="https://i.postimg.cc/fyDrfgs7/Picsart-26-08-19-18-30-32-277.png" group-title="TV Ecuador", Ecuavisa
+#EXTINF:-1 tvg-id="ec0001" tvg-name="Ecuavisa • Ecuador" tvg-logo="https://i.postimg.cc/BQX4fZTk/Ecuavisa.png" group-title="TV Ecuador", Ecuavisa
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx-EcuavisaHD.m3u8
 
