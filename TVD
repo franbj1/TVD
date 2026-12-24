@@ -185,23 +185,26 @@ https://nameless-resonance-f644.javimarki.workers.dev/36.m3u8
 
 TV Bolivia
 
-#EXTINF:-1 tvg-id="BOLIVIA TV.bo" tvg-logo="https://i.ibb.co/MyD8qwP5/1776689167710.webp" group-title="TV Bolivia", Bolivia TV
+#EXTINF:-1 tvg-id="bo0001" tvg-name="Bolivia TV (Canal 7)" tvg-logo="https://i.ibb.co/MyD8qwP5/1776689167710.webp" group-title="TV Bolivia", Bolivia TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx-BoliviaTVHD.m3u8
 
-#EXTINF:-1 tvg-id="BOLIVISION.bo" tvg-logo="https://i.ibb.co/VYbn0v4D/Picsart-26-03-27-15-51-52-410.webp" group-title="TV Bolivia", Bolivisión TV
+#EXTINF:-1 tvg-id="bo0005" tvg-name="Bolivisión • Bolivia" tvg-logo="https://i.ibb.co/VYbn0v4D/Picsart-26-03-27-15-51-52-410.webp" group-title="TV Bolivia", Bolivisión TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx-BolivisionHD.m3u8
 
-#EXTINF:-1 tvg-id="UNITEL.bo" tvg-logo="https://i.postimg.cc/0yN1Lyz1/Unitel.png" group-title="TV Bolivia", Unitel
+#EXTINF:-1 tvg-id="bo0002" tvg-name="Unitel • Bolivia" tvg-logo="https://i.postimg.cc/0yN1Lyz1/Unitel.png" group-title="TV Bolivia", Unitel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx-UnitelHD.m3u8
+
+#EXTINF:-1 tvg-id="bo0003" tvg-name="Red Uno • Bolivia" tvg-logo="https://i.postimg.cc/JzPvVs9Q/F13-Tupiza.png" group-title="TV Bolivia", Red Uno
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 
 #EXTINF:-1 tvg-id="RED UNO.bo" tvg-logo="https://i.postimg.cc/JzPvVs9Q/F13-Tupiza.png" group-title="TV Bolivia", F13+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8
 
-#EXTINF:-1 tvg-id="0956" tvg-name="ATB • Bolivia" tvg-logo="https://i.postimg.cc/7hP2gzZd/ATB.png" group-title="TV Bolivia", ATB Bolivia
+#EXTINF:-1 tvg-id="bo0004" tvg-name="ATB • Bolivia" tvg-logo="https://i.postimg.cc/7hP2gzZd/ATB.png" group-title="TV Bolivia", ATB Bolivia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx-ATB.m3u8
 
