@@ -3025,7 +3025,7 @@ https://joy.nx-pc.edge-apps.net/hls/kpnai-5f8d4-1pmch-5h5oe.m3u8
 
 ENT
 
-#EXTINF:-1 group-logo="https://i.postimg.cc/jS8yLQMs/ENT-Premium.png"
+#EXTINF:-1 group-logo="https://i.postimg.cc/5yv2qPKG/ENT.png"
 
 #EXTINF:-1 tvg-id="ENTMain.40mediaGroup" tvg-name="ENT Channel" tvg-logo="https://i.supaimg.com/86e68a8c-75f9-4189-87d3-e1423aaed192/d2611ebf-0966-4fbb-bdae-fafbc2a62496.png" group-title="ENT", ENT Channel
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
