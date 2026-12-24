@@ -362,11 +362,11 @@ https://labs.n4ri.xyz/testing/live/cyx_B76517003EC7A85027B1D9E.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx-RTS.m3u8
 
-#EXTINF:-1 tvg-id="ec0006" tvg-name="Ecuador TV" tvg-logo="https://i.ibb.co/d4Qp9PbB/Picsart-26-03-25-02-37-33-524.webp" group-title="TV Ecuador", Ecuador TV
+#EXTINF:-1 tvg-id="ec0006" tvg-name="Ecuador TV" tvg-logo="https://i.postimg.cc/MZfJJHRP/Ecuador-TV.png" group-title="TV Ecuador", Ecuador TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 
-#EXTINF:-1 tvg-id="TVC.ec" tvg-logo="https://i.ibb.co/JFjWx3Bd/TVCEcuador2023.webp" group-title="TV Ecuador", TVC
+#EXTINF:-1 tvg-id="TVC.ec" tvg-logo="https://i.postimg.cc/NMShrvhT/TVC.png" group-title="TV Ecuador", TVC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_651073194404252118847506.m3u8
 
