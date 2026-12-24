@@ -201,10 +201,6 @@ https://labs.n4ri.xyz/testing/live/cyx-UnitelHD.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_80625311981373264109618962.m3u8
 
-#EXTINF:-1 tvg-id="F13.bo" tvg-logo="https://i.postimg.cc/JzPvVs9Q/F13-Tupiza.png" group-title="TV Bolivia", F13+
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8
-
 #EXTINF:-1 tvg-id="bo0004" tvg-name="ATB • Bolivia" tvg-logo="https://i.postimg.cc/7hP2gzZd/ATB.png" group-title="TV Bolivia", ATB Bolivia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx-ATB.m3u8
@@ -381,10 +377,6 @@ https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 #EXTINF:-1 tvg-id="oromar +" tvg-logo="https://i.postimg.cc/d3McG9Nq/Picsart-26-08-19-19-12-01-786.png" group-title="TV Ecuador", Oromar +
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://stream.oromar.tv/hls/camriva/index.m3u8
-
-#EXTINF:-1 tvg-id="Educa TV.ec" tvg-logo="https://i.ibb.co/v48dP4DR/1774535800608.webp" group-title="TV Ecuador", Educa TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://avm.ecuamedia.net/educatv/live/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ECDF.ec" tvg-name="FUTBOL" tvg-logo="https://i.postimg.cc/7Pjh2bGg/ECDF.png" group-title="TV Ecuador", ECDF
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
