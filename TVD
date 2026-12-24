@@ -350,7 +350,7 @@ https://labs.n4ri.xyz/testing/live/cyx-EcuavisaHD.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx-TeleamazonasHD.m3u8
 
-#EXTINF:-1 tvg-id="ec0003" tvg-name="TC Televisión • Ecuador" tvg-logo="https://i.postimg.cc/rsRKgg9m/Picsart-26-08-19-18-35-06-245.png" group-title="TV Ecuador", TC Televisión
+#EXTINF:-1 tvg-id="ec0003" tvg-name="TC Televisión • Ecuador" tvg-logo="https://i.postimg.cc/rsRKgg9m/TC-Television.png" group-title="TV Ecuador", TC Televisión
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx-TCTelevisionHD.m3u8
 
