@@ -199,6 +199,7 @@ https://labs.n4ri.xyz/testing/live/cyx-UnitelHD.m3u8
 
 #EXTINF:-1 tvg-id="bo0003" tvg-name="Red Uno • Bolivia" tvg-logo="https://i.postimg.cc/JzPvVs9Q/F13-Tupiza.png" group-title="TV Bolivia", Red Uno
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+https://labs.n4ri.xyz/testing/live/cyx_80625311981373264109618962.m3u8
 
 #EXTINF:-1 tvg-id="RED UNO.bo" tvg-logo="https://i.postimg.cc/JzPvVs9Q/F13-Tupiza.png" group-title="TV Bolivia", F13+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
