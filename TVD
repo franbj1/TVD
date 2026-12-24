@@ -197,11 +197,11 @@ https://labs.n4ri.xyz/testing/live/cyx-BolivisionHD.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx-UnitelHD.m3u8
 
-#EXTINF:-1 tvg-id="bo0003" tvg-name="Red Uno • Bolivia" tvg-logo="https://i.postimg.cc/JzPvVs9Q/F13-Tupiza.png" group-title="TV Bolivia", Red Uno
+#EXTINF:-1 tvg-id="bo0003" tvg-name="Red Uno • Bolivia" tvg-logo="https://i.postimg.cc/L8XHV5Pp/Red-Uno.png" group-title="TV Bolivia", Red Uno
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_80625311981373264109618962.m3u8
 
-#EXTINF:-1 tvg-id="RED UNO.bo" tvg-logo="https://i.postimg.cc/JzPvVs9Q/F13-Tupiza.png" group-title="TV Bolivia", F13+
+#EXTINF:-1 tvg-id="F13.bo" tvg-logo="https://i.postimg.cc/JzPvVs9Q/F13-Tupiza.png" group-title="TV Bolivia", F13+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://tv.centaurychile.com/interactiva/streams/KIgB6QvZ0L8XaSLd3211668845221245.m3u8
 
@@ -228,10 +228,6 @@ https://tv2.bitstreaming.net:3235/multi_live/play_src.m3u8
 #EXTINF:-1 tvg-id="bo0010" tvg-name="Gigavisión • Bolivia"  tvg-logo="https://i.postimg.cc/nhTdx346/Picsart-26-08-29-14-51-59-908.png" group-title="TV Bolivia", Gigavisión
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://tv2.bitstreaming.net:3576/live/gigavisionlplive.m3u8
-
-#EXTINF:-1 tvg-id="Univalle TV.bo" tvg-logo="https://i.postimg.cc/VNgLysNH/Picsart-26-08-30-11-21-04-341.png" group-title="TV Bolivia", Univalle TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-http://master.tucableip.com/univalletv/video.m3u8
 
 #EXTINF:-1 tvg-id="XTO.bo" tvg-logo="https://i.postimg.cc/pXqZcYvt/XTO-TV.png" group-title="TV Bolivia", XTO TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
