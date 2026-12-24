@@ -187,6 +187,7 @@ TV Bolivia
 
 #EXTINF:-1 tvg-id="bo0001" tvg-name="Bolivia TV (Canal 7)" tvg-logo="https://i.ibb.co/MyD8qwP5/1776689167710.webp" group-title="TV Bolivia", Bolivia TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+http://190.181.61.93:8000/play/a001/index.m3u8
 https://labs.n4ri.xyz/testing/live/cyx-BoliviaTVHD.m3u8
 
 #EXTINF:-1 tvg-id="bo0005" tvg-name="Bolivisión • Bolivia" tvg-logo="https://i.ibb.co/VYbn0v4D/Picsart-26-03-27-15-51-52-410.webp" group-title="TV Bolivia", Bolivisión TV
