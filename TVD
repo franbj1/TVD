@@ -230,7 +230,7 @@ TV Colombia
 
 #EXTINF:-1 group-logo="https://i.ibb.co/LddkRrTd/Picsart-26-01-23-17-47-31-849.webp"
 
-#EXTINF:-1 tvg-id="0943" tvg-name="Canal RCN • Colombia" tvg-logo="https://i.postimg.cc/Qx9BnKVy/Picsart-26-08-23-23-48-55-161.png" group-title="TV Colombia", RCN Televisión
+#EXTINF:-1 tvg-id="co0002" tvg-name="Canal RCN • Colombia" tvg-logo="https://i.postimg.cc/Qx9BnKVy/Picsart-26-08-23-23-48-55-161.png" group-title="TV Colombia", RCN Televisión
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx-RCNHD.m3u8
 
