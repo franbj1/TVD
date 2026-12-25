@@ -230,25 +230,27 @@ TV Colombia
 
 #EXTINF:-1 group-logo="https://i.ibb.co/LddkRrTd/Picsart-26-01-23-17-47-31-849.webp"
 
-#EXTINF:-1 tvg-id="co0002" tvg-name="Canal RCN • Colombia" tvg-logo="https://i.postimg.cc/Qx9BnKVy/Picsart-26-08-23-23-48-55-161.png" group-title="TV Colombia", RCN Televisión
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://labs.n4ri.xyz/testing/live/cyx-RCNHD.m3u8
-
-#EXTINF:-1 tvg-id="0902" tvg-name="Caracol TV • Colombia" tvg-logo="https://i.postimg.cc/mkCVXsVb/Picsart-26-08-23-14-55-52-625.png" group-title="TV Colombia", Caracol Televisión
+#EXTINF:-1 tvg-id="co0001" tvg-name="Caracol TV • Colombia" tvg-logo="https://i.postimg.cc/mkCVXsVb/Picsart-26-08-23-14-55-52-625.png" group-title="TV Colombia", Caracol Televisión
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_C66BF237FA702B1575E.m3u8
 
-#EXTINF:-1 tvg-id="Canal Capital.co" tvg-name="Canal Capital • Colombia"  tvg-logo="https://i.postimg.cc/bvVHyvsf/Picsart-26-08-19-01-41-06-134.png" group-title="TV Colombia", Canal Capital
+#EXTINF:-1 tvg-id="co0002" tvg-name="Canal RCN • Colombia" tvg-logo="https://i.postimg.cc/Qx9BnKVy/Picsart-26-08-23-23-48-55-161.png" group-title="TV Colombia", RCN Televisión
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://cdnbarinas.tvzamora.com/canalcapital/index.m3u8
-https://hls-us.tvabierta.net/secure-hls/canalcapital.m3u8
-http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
+https://labs.n4ri.xyz/testing/live/cyx-RCNHD.m3u8
 
 #EXTINF:-1 tvg-id="CaliTV.co" tvg-name="Cali TV • Colombia" tvg-logo="https://i.postimg.cc/3R3Zd7NJ/Picsart-26-08-18-23-40-45-478.png" group-title="TV Colombia", Cali TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://5ab772334c39c.streamlock.net/live-calitv/calitv1/playlist.m3u8?DVR
 
-#EXTINF:-1 tvg-id="Cablenoticias.co"  tvg-name="Cable Notícias • Colombia" tvg-logo="https://i.postimg.cc/3r15rkpP/Cable-Noticias.png" group-title="TV Colombia", Cable Notícias
+#EXTINF:-1 tvg-id="co0009" tvg-name="Canal Capital • Colombia"  tvg-logo="https://i.postimg.cc/bvVHyvsf/Picsart-26-08-19-01-41-06-134.png" group-title="TV Colombia", Canal Capital
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+http://138.121.15.230:9002/CANAL-CAPITAL/index.m3u8
+
+#EXTINF:-1 tvg-id="co0010" tvg-name="Citytv • Colombia" tvg-logo="https://i.postimg.cc/YCLS85nY/Picsart-26-08-23-23-28-11-611.png" group-title="TV Colombia", City TV
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
+https://labs.n4ri.xyz/testing/live/cyx-CityTV.m3u8
+
+#EXTINF:-1 tvg-id="co0011"  tvg-name="Cablenotícias • Colombia" tvg-logo="https://i.postimg.cc/3r15rkpP/Cable-Noticias.png" group-title="TV Colombia", Cable Notícias
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 http://5ea86ddd14ce7.streamlock.net:1935/live/cable09061970/.m3u8?DVR
 
