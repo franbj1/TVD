@@ -471,11 +471,11 @@ https://nog-live1-ott.izzigo.tv/12/out/u/dash/LAS-ESTRELLAS-2HRS-HD/default.mpd
 #EXTVLCOPT:http-user-agent=izzigo/11.5.1(8)_prd izzigo ahh (Linux;Android 10) ExoPlayerLib/2.14.2
 https://nog-live-ott.izzigo.tv/out/u/dash/CDMX1/AZTECA-UNO-HD/default.mpd
 
-#EXTINF:-1 tvg-id="UniMás (KAJB) Yuma, AZ HD.us" tvg-logo="https://i.ibb.co/tPJtHsmR/umas-1-spot-wht.webp" group-title="TV México", Unimás
-https://labs.n4ri.xyz/testing/live/UnimasEast-cyx.m3u8
+#EXTINF:-1 tvg-id="UniMás (KAJB) Yuma, AZ HD.us" tvg-logo="https://i.ibb.co/tPJtHsmR/umas-1-spot-wht.webp" group-title="TV México", Unimás East
+https://labs.n4ri.xyz/testing/live/UnimasEastHD-cyx.m3u8
 
-#EXTINF:-1 tvg-id="UniMás (KFTU) Tucson, AZ HD.us" tvg-logo="https://i.ibb.co/tPJtHsmR/umas-1-spot-wht.webp" group-title="TV México", Unimás NY
-https://cors-proxy.cooks.fyi:443/https://streaming-live-fcdn.api.prd.univisionnow.com/wfut/wfut.isml/dash.mpd
+#EXTINF:-1 tvg-id="UniMás (KFTU) Tucson, AZ HD.us" tvg-logo="https://i.ibb.co/tPJtHsmR/umas-1-spot-wht.webp" group-title="TV México", Unimás West
+https://labs.n4ri.xyz/testing/live/UnimasWestHD-cyx.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.ibb.co/hx2cfKf1/Picsart-25-11-28-14-51-20-027.webp" group-title="TV México", Galavisión East
 https://labs.n4ri.xyz/testing/live/GalavisionEast-cyx.m3u8
@@ -484,7 +484,7 @@ https://labs.n4ri.xyz/testing/live/GalavisionEast-cyx.m3u8
 https://labs.n4ri.xyz/testing/live/GalavisionWest-cyx.m3u8
 
 #EXTINF:-1 tvg-id="Univision.py" tvg-logo="https://i.ibb.co/Gv5W2LgC/logo-univision.webp" group-title="TV México", Univisión TV
-https://labs.n4ri.xyz/testing/live/UnivisionEast-cyx.m3u8
+https://labs.n4ri.xyz/testing/live/UnivisionEastHD-cyx.m3u8
 
 #EXTINF:-1 tvg-id="UNI (KMEX) Los Angeles, CA HD.us" tvg-logo="https://i.ibb.co/NdWr61XS/Picsart-26-01-15-02-55-54-266.webp" group-title="TV México", Univisión 34 LA
 http://cors.tundracast.com:2000/https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/dash.mpd
