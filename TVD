@@ -208,7 +208,7 @@ https://labs.n4ri.xyz/testing/live/cyx-ATB.m3u8
 
 #EXTINF:-1 tvg-id="bo0006" tvg-name="PAT • Bolivia"  tvg-logo="https://i.postimg.cc/cHKZwg1M/Picsart-26-08-29-15-07-52-708.png" group-title="TV Bolivia", Pat TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://www.redpat.tv:8000/play/12/index.m3u8
+https://labs.n4ri.xyz/testing/live/cyx_7CF99C222AF99CB4FE799155.m3u8
 
 #EXTINF:-1 tvg-id="bo0007" tvg-name="Cadena A • Bolivia" tvg-logo="https://i.postimg.cc/Bv5PRndR/Picsart-26-08-29-16-00-27-684.png" group-title="TV Bolivia", Cadena A
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
