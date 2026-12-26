@@ -358,15 +358,15 @@ https://labs.n4ri.xyz/testing/live/cyx-RTS.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://video-eu1.streamerr.co/hls/s64029a8fdf/live.m3u8
 
-#EXTINF:-1 tvg-id="TVC.ec" tvg-logo="https://i.postimg.cc/NMShrvhT/TVC.png" group-title="TV Ecuador", TVC
+#EXTINF:-1 tvg-id="TVC.ec" tvg-name="TVC" tvg-logo="https://i.postimg.cc/NMShrvhT/TVC.png" group-title="TV Ecuador", TVC
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_651073194404252118847506.m3u8
 
-#EXTINF:-1 tvg-id="oromar" tvg-logo="https://i.postimg.cc/Pf1h8NxX/Oromar-TV.png" group-title="TV Ecuador", Oromar TV
+#EXTINF:-1 tvg-id="oromar" tvg-name="Oromar • Ecuador" tvg-logo="https://i.postimg.cc/Pf1h8NxX/Oromar-TV.png" group-title="TV Ecuador", Oromar TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://stream.oromar.tv/hls/oromartv_hi/index.m3u8
 
-#EXTINF:-1 tvg-id="ECDF.ec" tvg-name="FUTBOL" tvg-logo="https://i.postimg.cc/7Pjh2bGg/ECDF.png" group-title="TV Ecuador", ECDF
+#EXTINF:-1 tvg-id="ECDF.ec" tvg-name="ECDF • Ecuador"" tvg-logo="https://i.postimg.cc/W3HZRRS6/ECDF.png" group-title="TV Ecuador", ECDF
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_93531158996778016.m3u8
 
