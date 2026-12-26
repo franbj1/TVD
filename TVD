@@ -1847,11 +1847,9 @@ https://labs.n4ri.xyz/testing/live/cyx_41537558028489207349406.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_3CF30365E76B2ACE41F2457.m3u8
 
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=218be4cb823d45aa99861cf532f83d7d:e50230ab33edf01dc89780b1e12323cb
 #EXTINF:-1 tvg-id="uy0001" tvg-name="Canal 5 (Medios Públicos) • Uruguay"  tvg-logo="https://i.postimg.cc/FHSYVJJJ/Picsart-26-09-16-17-37-33-636.png" group-title="TV Uruguay", Canal 5
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
-https://mcgo3.boldmss.com/CANAL_5/CANAL_5_MC.isml/manifest.mpd
+https://labs.n4ri.xyz/testing/live/cyx_86146FCDF9DFBC48D83485FC.m3u8
 
 #EXTINF:-1 tvg-id="uy0005" tvg-name="TV Ciudad • Uruguay"  tvg-logo="https://i.postimg.cc/qqBryNpZ/Picsart-26-07-02-16-08-21-962.png" group-title="TV Uruguay", TV Ciudad
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
