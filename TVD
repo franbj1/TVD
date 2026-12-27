@@ -387,10 +387,6 @@ https://labs.n4ri.xyz/testing/live/cyx-VTVHD.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8
 
-#EXTINF:-1 tvg-id="VALE TV.ve" tvg-logo="https://i.postimg.cc/WzSrDkv7/Picsart-26-09-03-13-19-49-615.png" group-title="TV Venezuela", Vale TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://59d39900ebfb8.streamlock.net/valetv_480/valetv_480/playlist.m3u8
-
 #EXTINF:-1 tvg-id="CANAL I.ve" tvg-logo="https://i.postimg.cc/CMq0MNm3/Canal-i-isologo-2026.png" group-title="TV Venezuela", Canal 𝙞
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://streaming.canal-i.com/canal-i/live/master.m3u8
@@ -414,10 +410,6 @@ https://59d39900ebfb8.streamlock.net/tvfamilia_480p/tvfamilia_480p/.m3u8
 #EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/g2Fx25Gq/Picsart-26-09-04-15-56-07-827.png group-title="TV Venezuela", Promar TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://vcp.myplaytv.com/promar/promar/playlist.m3u8
-
-#EXTINF:-1 tvg-id="SHOWVEN TV.ve" tvg-logo="https://i.postimg.cc/rmkVtyM9/Picsart-26-09-03-15-07-30-031.png" group-title="TV Venezuela", Show Ven
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://cdnbarinas.tvzamora.com/showven/index.m3u8
 
 TV México
 
