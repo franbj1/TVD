@@ -2815,7 +2815,7 @@ https://dish-arg.akamaized.net/Content/DASH/Live/channel(Nickelodeon)/manifest.m
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=6678b21d11148fc9604268ddbe008d72:8ba320049c30a2df809a90679c49b63d
 #EXTINF:-1 tvg-id="Nick Jr..uy" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/863/CH_LOGO/800/542/0/0/61362740071226.png" group-title="Infantil", Nick Jr.
-https://dish-arg.akamaized.net/Content/DASH/Live/channel(nickjrhd)/manifest.mpd
+https://labs.n4ri.xyz/testing/live/cyx_79296571686130584029.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=clearkey
 #KODIPROP:inputstream.adaptive.license_key=82d882f3aada7d99b71695d0cb418538:ce445596de9e7a97f62515559cd67bdb
