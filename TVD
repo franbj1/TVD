@@ -1850,11 +1850,11 @@ https://streamingmcbo.ddns.net:8081/ucltelevision/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://5e50264bd6766.streamlock.net:443/canal11ury/videocanal11ury/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/SQZsNdxM/1783012663087.png" group-title="TV Uruguay", TV Florida
+#EXTINF:-1 tvg-id="CanaldeTest.ar" tvg-logo="https://i.postimg.cc/SQZsNdxM/1783012663087.png" group-title="TV Uruguay", TV Florida
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://hostingservicios.info/hls/tv-florida.m3u8
 
-#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/SsjMpn6X/Del-Sur-TV.png" group-title="TV Uruguay", Del Sur TV
+#EXTINF:-1 tvg-id="ConexiónEducativa.ar" tvg-logo="https://i.postimg.cc/SsjMpn6X/Del-Sur-TV.png" group-title="TV Uruguay", Del Sur TV
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://stmv.gmpro.top/surtv/surtv/playlist.m3u8
 
