@@ -367,7 +367,7 @@ TV Venezuela
 https://labs.n4ri.xyz/testing/live/cyx_64188486940047017268.m3u8
 https://dai.google.com/linear/hls/event/q2LqrJ2ZRP6UuyzA6X0VsA/master.m3u8
 
-#EXTINF:-1 tvg-id="VENEVISION PLUS.ve" tvg-logo="https://i.postimg.cc/RZ90BmZz/Picsart-26-09-04-15-03-39-764.png" group-title="TV Venezuela", Venevisión Plus
+#EXTINF:-1 tvg-id="VENEVISIONPLUS.ve" tvg-logo="https://i.postimg.cc/RZ90BmZz/Picsart-26-09-04-15-03-39-764.png" group-title="TV Venezuela", Venevisión Plus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://veplus-ioriver-cdn.encoders.immergo.tv/master.m3u8
 
@@ -387,7 +387,7 @@ https://labs.n4ri.xyz/testing/live/cyx-VTVHD.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://vs20.live.opencaster.com/tves_5fd18b1e/index.m3u8
 
-#EXTINF:-1 tvg-id="CANAL I.ve" tvg-logo="https://i.postimg.cc/CMq0MNm3/Canal-i-isologo-2026.png" group-title="TV Venezuela", Canal 𝙞
+#EXTINF:-1 tvg-id="CANALI.ve" tvg-logo="https://i.postimg.cc/CMq0MNm3/Canal-i-isologo-2026.png" group-title="TV Venezuela", Canal 𝙞
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://streaming.canal-i.com/canal-i/live/master.m3u8
 
@@ -395,7 +395,7 @@ https://streaming.canal-i.com/canal-i/live/master.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://59d39900ebfb8.streamlock.net/globo-720p/globo-720p/playlist.m3u8
 
-#EXTINF:-1 tvg-id="TELESUR.ve" tvg-logo="https://i.postimg.cc/hv0Z40PX/Picsart-26-09-05-02-04-15-947.png" group-title="TV Venezuela", Telesur
+#EXTINF:-1 tvg-id="0204" tvg-name="Telesur • Venezuela" tvg-logo="https://i.postimg.cc/hv0Z40PX/Picsart-26-09-05-02-04-15-947.png" group-title="TV Venezuela", Telesur
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 
@@ -403,13 +403,9 @@ https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://mblenmain01.telesur.ultrabase.net/mblivev3/hd/.m3u8
 
-#EXTINF:-1 tvg-id="TV FAMILIA.ve" tvg-logo="https://i.ibb.co/211vNs4Z/Picsart-25-11-23-14-47-40-344.webp" group-title="TV Venezuela", TV Familia
+#EXTINF:-1 tvg-id="TVFAMILIA.ve" tvg-logo="https://i.ibb.co/211vNs4Z/Picsart-25-11-23-14-47-40-344.webp" group-title="TV Venezuela", TV Familia
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://59d39900ebfb8.streamlock.net/tvfamilia_480p/tvfamilia_480p/.m3u8
-
-#EXTINF:-1 tvg-id="Canal de Test.ar" tvg-logo="https://i.postimg.cc/g2Fx25Gq/Picsart-26-09-04-15-56-07-827.png group-title="TV Venezuela", Promar TV
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
-https://vcp.myplaytv.com/promar/promar/playlist.m3u8
 
 TV México
 
