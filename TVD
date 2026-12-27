@@ -362,12 +362,12 @@ TV Venezuela
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/43VJgXd5/Picsart-26-09-03-03-45-15-041.png"
 
-#EXTINF:-1 tvg-id="VENEVISION.ve" tvg-logo="https://i.postimg.cc/HWb2C3VM/Picsart-26-09-05-01-43-21-033.png" group-title="TV Venezuela", Venevisión
+#EXTINF:-1 tvg-id="VENEVISION.ve" tvg-logo="https://i.postimg.cc/vB2q5h9x/Venevision.png" group-title="TV Venezuela", Venevisión
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_64188486940047017268.m3u8
 https://dai.google.com/linear/hls/event/q2LqrJ2ZRP6UuyzA6X0VsA/master.m3u8
 
-#EXTINF:-1 tvg-id="VENEVISIONPLUS.ve" tvg-logo="https://i.postimg.cc/RZ90BmZz/Picsart-26-09-04-15-03-39-764.png" group-title="TV Venezuela", Venevisión Plus
+#EXTINF:-1 tvg-id="VENEVISIONPLUS.ve" tvg-logo="https://i.postimg.cc/RZ90BmZz/Picsart-26-09-04-15-03-39-764.png" group-title="TV Venezuela", VePlus
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Safari/537.36"
 https://veplus-ioriver-cdn.encoders.immergo.tv/master.m3u8
 
