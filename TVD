@@ -1842,7 +1842,7 @@ https://labs.n4ri.xyz/testing/live/cyx_86146FCDF9DFBC48D83485FC.m3u8
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://labs.n4ri.xyz/testing/live/cyx_5959905171034333.m3u8
 
-#EXTINF:-1 tvg-id="UCL.uy" tvg-logo="https://i.postimg.cc/85ZSnBV0/Picsart-26-09-01-14-54-58-933.png" group-title="TV Uruguay", UCL Televisión
+#EXTINF:-1 tvg-id="0632" tvg-name="UCL TV" tvg-logo="https://i.postimg.cc/85ZSnBV0/Picsart-26-09-01-14-54-58-933.png" group-title="TV Uruguay", UCL Televisión
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/122.0.0.0 Safari/537.36"
 https://streamingmcbo.ddns.net:8081/ucltelevision/playlist.m3u8
 
