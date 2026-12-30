@@ -340,7 +340,7 @@ https://labs.n4ri.xyz/testing/live/cyx-Azteca1HD.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://m3ukodi.com/php/clearkey_hextobase64/results.php?key%5B%5D=ac71c079e88f068aad80e947bac1b494&keyid%5B%5D=2c73635de48c1033f60965175563af02
-#EXTINF:-1 tvg-id="Distrito Comedia.mx" tvg-logo="https://i.ibb.co/nNPk6qy7/Picsart-25-11-06-20-57-00-215.webp" group-title="TV México", Distrito Comedia
+#EXTINF:-1 tvg-id="Distrito Comedia.mx" tvg-logo="https://i.postimg.cc/nrG6chqV/Distrito-Comedia.png" group-title="TV México", Distrito Comedia
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/jainwiiq5g/out/v1/1094f5319566443cb6a9000810384a1a/cenc.mpd
 
 #EXTINF:-1 tvg-id="UNICABLE.mx" tvg-logo="https://i.ibb.co/nMmTj0r2/Picsart-25-11-06-20-24-17-965.webp" group-title="TV México", Unicable
