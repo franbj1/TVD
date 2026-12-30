@@ -326,17 +326,20 @@ TV México
 
 #EXTINF:-1 group-logo="https://i.ibb.co/KpNwcXYD/Picsart-26-01-09-20-33-45-551.webp"
 
-#EXTINF:-1 tvg-id="AZTECA 7.mx" tvg-logo="https://i.ibb.co/xSCdHv2R/Picsart-25-11-07-16-08-09-052.webp" group-title="TV México", Azteca 7
+#EXTINF:-1 tvg-id="mx0002" tvg-name="Azteca Uno • México" tvg-logo="https://i.ibb.co/rK4tQB7v/Logo-Azteca-Uno-2023.webp" group-title="TV México", Azteca Uno
 #EXTVLCOPT:http-user-agent=izzigo/11.5.1(8)_prd izzigo ahh (Linux;Android 10) ExoPlayerLib/2.14.2
-https://labs.n4ri.xyz/testing/live/cyx_E3A28A928F231FEF7C67A.m3u8
+https://labs.n4ri.xyz/testing/live/cyx-Azteca1HD.m3u8
 
-#EXTINF:-1 tvg-id="CANAL 5.mx" tvg-logo="https://i.ibb.co/d4MyZMKh/df094zq-78040c6e-c793-4b3a-8625-2cbd17270409.png" group-title="TV México", Canal 5
+#EXTINF:-1 tvg-id="mx0003" tvg-name="Canal 5 • México" tvg-logo="https://i.ibb.co/d4MyZMKh/df094zq-78040c6e-c793-4b3a-8625-2cbd17270409.png" group-title="TV México", Canal 5
 #EXTVLCOPT:http-user-agent=izzigo/11.5.1(8)_prd izzigo ahh (Linux;Android 10) ExoPlayerLib/2.14.2
 https://labs.n4ri.xyz/testing/live/cyx-Canal5HD.m3u8
 
-#EXTINF:-1 tvg-id="AZTECA UNO.mx" tvg-logo="https://i.ibb.co/rK4tQB7v/Logo-Azteca-Uno-2023.webp" group-title="TV México", Azteca Uno
+#EXTINF:-1 tvg-id="mx0004" tvg-name="Azteca 7 • México" tvg-logo="https://i.ibb.co/xSCdHv2R/Picsart-25-11-07-16-08-09-052.webp" group-title="TV México", Azteca 7
 #EXTVLCOPT:http-user-agent=izzigo/11.5.1(8)_prd izzigo ahh (Linux;Android 10) ExoPlayerLib/2.14.2
-https://labs.n4ri.xyz/testing/live/cyx-Azteca1HD.m3u8
+https://labs.n4ri.xyz/testing/live/cyx_E3A28A928F231FEF7C67A.m3u8
+
+#EXTINF:-1 tvg-id="mx0005" tvg-name="Imagen Televisión • México" tvg-logo="https://i.ibb.co/5LyfhWn/imagentv.png" group-title="TV México", Imagen Televisión
+https://labs.n4ri.xyz/testing/live/cyx-Imagen.m3u8
 
 #KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
 #KODIPROP:inputstream.adaptive.license_key=https://m3ukodi.com/php/clearkey_hextobase64/results.php?key%5B%5D=ac71c079e88f068aad80e947bac1b494&keyid%5B%5D=2c73635de48c1033f60965175563af02
