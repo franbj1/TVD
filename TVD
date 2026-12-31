@@ -6,7 +6,7 @@ Televisión Nacional
 
 #EXTINF:-1 tvg-logo="" group-title="Nacional", EVENTOS XUPER
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
-https://labs.n4ri.xyz/testing/live/cyx_9304648556115472388808607517.m3u8
+https://labs.n4ri.xyz/testing/live/cyx_7748717626386099353222253417.m3u8
 
 #EXTINF:-1 tvg-id="ar0001" tvg-name="Canal siete • Argentina" tvg-logo="https://i.postimg.cc/ncSzmXSD/Canal-7-Siete.png" group-title="Nacional", Canal 7 Siete
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
