@@ -4,7 +4,7 @@ Televisión Nacional
 
 #EXTINF:-1 group-logo="https://i.postimg.cc/RhQbhXD6/Picsart-26-07-20-00-07-13-069.png"
 
-#EXTINF:-1 tvg-id="Netflix.ar" tvg-logo="" group-title="Nacional", XUPER Netflix
+#EXTINF:-1 tvg-id="Netflix.ar" tvg-logo="https://i.postimg.cc/fRDQwZB5/Netflix.png" group-title="Nacional", XUPER Netflix
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 13; Pixel 7) AppleWebKit/537.36 (KHTML, como Gecko) Chrome/112.0.0.0 Mobile Safari/537.36
 https://labs.n4ri.xyz/testing/live/cyx_7748717626386099353222253417.m3u8
 
